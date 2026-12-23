@@ -5,7 +5,7 @@
   "lenses": {
     "tps_created": {"unit": "tx/sec", "T1": [0.008, 0.03], "T2": [1.6, 16], "T3": [63, 254],
       "assumptions": {"tx_per_org_per_yr": [500, 2000]}, "confidence": "medium",
-      "note": "T3 >50 TPS exceeds Babylon ~50 DeFi TPS; presumes Xi'an sharding"},
+      "note": "T3 >50 TPS exceeds Babylon's capacity (at least 50 TPS; actual use ~0.006-0.035 TPS); presumes Xi'an sharding"},
     "mest": {"ratio": 7, "reduction_pct": 86,
       "new_captured_yr": {"T1": [250000, 1000000], "T2": [50000000, 500000000], "T3": 4000000000},
       "legacy_displaced_yr": {"T1": [1750000, 7000000], "T2": [350000000, 3500000000], "T3": 28000000000},

@@ -12,7 +12,7 @@
 - Foundational: adoption-tier model + VRL methodology (architect/).
 
 ## Key Findings
-- **Big Number: ~730–6,100 net-new TPS at T3** (15–120× Babylon's ~50 DeFi TPS → sharding-era load).
+- **Big Number: ~730–6,100 net-new TPS at T3** (15–120× Babylon's capacity of at least 50 TPS → sharding-era load; actual use is ~0.006–0.035 TPS).
 - **Increment Ranking: CCS #1 (69.8), SRU #2 (68.5), Business Ops #3 (65.8)** — top 3 tightly bunched,
   three different strategies. Ferg's "SRU-leads" prior is half-right: SRU = biggest prize, CCS = best ROI.
 - **The 7:1 MEST-compression constant does not apply to SBI/RUBIS** — no legacy rail to compress against

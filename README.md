@@ -12,7 +12,8 @@ new question. Source theses in [`sources/`](sources/). Full design in [`BRIEF.md
 
 ### **~730 – 6,100 net-new Radix TPS at movement scale (T3)**
 
-15–120× Radix Babylon's live ~50 DeFi TPS. Supporting: **~$0.65–6.2T** tokenizable local
+15–120× what Radix Babylon is [built to handle](https://www.radixdlt.com/articles-learn/what-is-the-throughput-tps-of-radixs-babylon-mainnet) (at least 50 TPS). It carries about
+0.006–0.035 TPS today, so this is a ceiling to grow into, not a forecast. Supporting: **~$0.65–6.2T** tokenizable local
 resources · **~$18–190B/yr** retained locally · **~$0.5–1.5B/yr** XRD burned. Live dashboard:
 [**quackstra.github.io/local-universe**](https://quackstra.github.io/local-universe/).
 

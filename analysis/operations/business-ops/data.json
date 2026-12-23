@@ -6,7 +6,7 @@
     "tps_created": {"unit": "tx/sec", "T1": [0.08, 0.63], "T2": [16, 159], "T3": [634, 5074],
       "assumptions": {"tx_per_business_per_yr": [5000, 40000], "note": "payments-dominated; streaming payroll excluded to stay conservative"},
       "confidence": "medium", "highest_tps": true,
-      "note": "T2/T3 far exceed Babylon ~50 DeFi TPS; requires Xi'an sharding (~1.4M tested peak)"},
+      "note": "T3 far exceeds Babylon's capacity (at least 50 TPS; actual use ~0.006-0.035 TPS), and upper T2 does too; requires Xi'an sharding (~1.4M tested peak)"},
     "mest": {"ratio": 7, "reduction_pct": 86,
       "new_captured_yr": {"T1": [2500000, 20000000], "T2": [500000000, 5000000000], "T3": 40000000000},
       "legacy_displaced_yr": {"T1": [17500000, 140000000], "T2": [3500000000, 35000000000], "T3": 280000000000},
@@ -24,6 +24,6 @@
       "confidence": "medium", "headline_lens": true,
       "note": "~40B tx/yr at T3 = dominant XRD sink of all six ventures"}
   },
-  "caveat": "T2/T3 volumes (16-5,074 TPS) blow past Radix Babylon's live ~50 DeFi TPS — upper tiers contingent on Xi'an sharding + merchants tolerating crypto-rail UX. Standalone prize modest; value is as the force-multiplier rail every other venture rides on.",
+  "caveat": "T3 and upper-T2 volumes (up to 5,074 TPS) blow past Radix Babylon's capacity of at least 50 TPS — upper tiers contingent on Xi'an sharding + merchants tolerating crypto-rail UX. Standalone prize modest; value is as the force-multiplier rail every other venture rides on.",
   "sources": ["https://learn.radixdlt.com/article/what-is-the-throughput-tps-of-radixs-babylon-mainnet", "https://learn.radixdlt.com/article/how-do-transaction-fees-work-on-radix", "https://www.skyquestt.com/report/smb-software-market", "https://straitsresearch.com/report/payroll-outsourcing-market", "https://www.gminsights.com/industry-analysis/point-of-sale-pos-terminals-market", "https://medium.com/superfluid-blog/coinshift-streamlines-crypto-payroll-with-superfluid-money-streams-20d5cda6d763", "https://www.ifc.org/en/what-we-do/msme-day", "https://defillama.com/chain/radix"]
 }
