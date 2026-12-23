@@ -10,8 +10,17 @@
 
 ### **~730 – 6,100 net-new Radix TPS at movement scale (T3)**
 
-That is **15–120× Radix Babylon's live ~50 DeFi TPS** — a load that only exists in a
-post–Xi'an-sharding world. The prize is real; it is also a scaling mandate.
+That is **15–120× Radix Babylon's capacity**, which Radix describes as
+["at least 50" TPS](https://www.radixdlt.com/articles-learn/what-is-the-throughput-tps-of-radixs-babylon-mainnet).
+The upper tiers need Xi'an sharding.
+
+It is far further from today's **use**. Babylon carries roughly **0.006–0.035 TPS**, so even the low
+end is more than 20,000× current traffic. Demand is the first constraint, not throughput.
+
+> **Correction, 2026-12-22.** Earlier versions called ~50 TPS Babylon's "live" load. The source
+> gives it as capacity. Use is measured from the public Radix Gateway's transaction stream: monthly
+> medians of 0.007–0.035 TPS from July to December 2026, and 0.006 TPS over the latest 1,000
+> transactions (21–23 December).
 
 | Supporting headline (T3) | Range |
 |---|---|

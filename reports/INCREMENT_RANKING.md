@@ -16,8 +16,11 @@ adoption-velocity **0.20** · regulatory-risk (inverse, higher=safer) **0.10** �
 | **2** | **SRU** | **90** | 55 | 80 | 60 | 35 | 75 | **68.5** |
 | **3** | **Business Ops** | 50 | **75** | 85 | 50 | 65 | **90** | **65.8** |
 | 4 | DAO-JOBS | 65 | 55 | 75 | 45 | 35 | 75 | **58.5** |
-| 5 | SBI/ScryptDole | 50 | 40 | 60 | 65 | 25 | 70 | **53.0** |
-| 6 | RUBIS | 42 | 62 | 60 | 55 | 48 | 50 | **52.0** |
+| 5 | RUBIS | 42 | 62 | 60 | 55 | 48 | 50 | **52.7** |
+| 6 | SBI/ScryptDole | 50 | 40 | 60 | 65 | 25 | 70 | **52.0** |
+
+> **Correction, 2026-12-22.** SBI was listed at 53.0 and RUBIS at 52.0. The published scores and
+> weights give 52.0 and 52.7, so they swap places. The top four are unchanged.
 
 ## Reading the result
 
@@ -39,6 +42,13 @@ SBI and RUBIS sit at the bottom **not for lack of ambition but for lack of a flo
 can collapse toward zero (Circles-Berlin 90% cash-out), Sybil-resistance is unsolved-and-expensive,
 and regulatory exposure is the worst of the six. Their one genuine strength — fastest account
 acquisition in crypto — is an RVC story, not a value story.
+
+## How firm is first place?
+
+CCS leads SRU by 1.3 points on scores that are judgement calls. In a 40,000-draw simulation CCS came
+first in 89% of draws when only the weights moved (±30%), 63% when each score moved by about 5
+points, and 49% when scores moved by about 10 points and the weights moved too. Treat CCS as the
+favourite, not a settled winner.
 
 ## Recommendation
 

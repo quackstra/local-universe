@@ -107,7 +107,7 @@ footer a { color: var(--teal); text-decoration: none; }
     <div class="kicker">Local-Universe · a Universe-of-… research project</div>
     <h1>Sizing the prize of <span class="grad">LoFi on Radix</span></h1>
     <div class="bignum">~730–6,100</div>
-    <p class="bignum-label">net-new Radix <b>TPS</b> the full <em>ScryptDole + Local Stack</em> thesis could create at movement scale — <b>15–120× Babylon's live ~50 DeFi TPS</b>.</p>
+    <p class="bignum-label">net-new Radix <b>TPS</b> the full <em>ScryptDole + Local Stack</em> thesis could create at movement scale — <b>15–120× Babylon's capacity</b> of at least 50 TPS, and more than 20,000× the ~0.006–0.035 TPS it carries today.</p>
     <div class="hero-strip">
       <span class="chip"><b>$0.65–6.2T</b> tokenizable local resources</span>
       <span class="chip"><b>$18–190B/yr</b> retained locally</span>
@@ -185,8 +185,8 @@ footer a { color: var(--teal); text-decoration: none; }
             <tr><td>2</td><td><b>SRU</b></td><td class="num">68.5</td><td><span class="badge b-red">high</span></td></tr>
             <tr><td>3</td><td><b>Business Ops</b></td><td class="num">65.8</td><td><span class="badge b-green">low</span></td></tr>
             <tr><td>4</td><td>DAO-JOBS</td><td class="num">58.5</td><td><span class="badge b-red">high</span></td></tr>
-            <tr><td>5</td><td>SBI / ScryptDole</td><td class="num">53.0</td><td><span class="badge b-red">highest</span></td></tr>
-            <tr><td>6</td><td>RUBIS</td><td class="num">52.0</td><td><span class="badge b-amber">medium</span></td></tr>
+            <tr><td>5</td><td>RUBIS</td><td class="num">52.7</td><td><span class="badge b-amber">medium</span></td></tr>
+            <tr><td>6</td><td>SBI / ScryptDole</td><td class="num">52.0</td><td><span class="badge b-red">highest</span></td></tr>
           </tbody>
         </table>
       </div>
@@ -252,10 +252,10 @@ new Chart(document.getElementById('ttrChart'), {
 new Chart(document.getElementById('rankChart'), {
   type: 'bar',
   data: {
-    labels: ['CCS','SRU','Business Ops','DAO-JOBS','SBI','RUBIS'],
+    labels: ['CCS','SRU','Business Ops','DAO-JOBS','RUBIS','SBI'],
     datasets: [{
       label: 'Weighted score (0–100)',
-      data: [69.8, 68.5, 65.8, 58.5, 53.0, 52.0],
+      data: [69.8, 68.5, 65.8, 58.5, 52.7, 52.0],
       backgroundColor: ['#22c55e','#06b6d4','#06b6d4','#475569','#475569','#475569'],
       borderRadius: 6
     }]
